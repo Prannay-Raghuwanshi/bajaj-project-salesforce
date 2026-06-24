@@ -1,0 +1,2 @@
+# Railway / Render deployment
+# Set PORT env var automatically; app reads server.port=${PORT:8080}
